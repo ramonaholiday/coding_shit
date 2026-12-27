@@ -1,4 +1,4 @@
-val = input("Write the value of a variable: ")
+val = input("Write a number: ")
 print("The value you wrote is", val)
 ans = input("Is that correct? (y/n): ")
 
